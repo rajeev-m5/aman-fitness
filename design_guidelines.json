@@ -1,0 +1,178 @@
+{
+  "project": {
+    "name": "Aman Fitness Gym & Spa",
+    "owner": "Aman Panwar",
+    "instagram": "@aman_fitness_gym_spa",
+    "whatsapp": "+91 98492 45376",
+    "location": "Hayathnagar, Rangareddy, Telangana, India",
+    "map_link": "https://maps.app.goo.gl/LtM5EssZuXoLf9Hx5",
+    "hours": "Mon-Sun 5 AM – 10 PM",
+    "tagline": "Commit to Be Fit",
+    "app_type": "marketing_site"
+  },
+  "theme": {
+    "mode": "dark",
+    "archetype": "2_performance_pro",
+    "vibe": "High energy, command-center focus, cinematic, intense, premium, tactical minimalism"
+  },
+  "colors": {
+    "background": {
+      "default": "#0a0a0a",
+      "surface": "#121212",
+      "surface_elevated": "#1e1e1e"
+    },
+    "primary": {
+      "default": "#e63946",
+      "hover": "#f24855",
+      "glow": "rgba(230, 57, 70, 0.4)"
+    },
+    "secondary": {
+      "default": "#f4a261",
+      "hover": "#f5b076"
+    },
+    "text": {
+      "primary": "#ffffff",
+      "secondary": "#aaaaaa",
+      "inverse": "#0a0a0a"
+    },
+    "utility": {
+      "whatsapp_green": "#25D366",
+      "divider": "rgba(255, 255, 255, 0.1)",
+      "overlay": "rgba(10, 10, 10, 0.6)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "'Bebas Neue', sans-serif",
+      "body": "'Poppins', sans-serif"
+    },
+    "scale": {
+      "h1": "text-6xl md:text-8xl lg:text-9xl tracking-tighter uppercase leading-[0.9]",
+      "h2": "text-4xl md:text-5xl lg:text-6xl tracking-tight uppercase leading-none",
+      "h3": "text-2xl md:text-3xl tracking-tight uppercase",
+      "body": "text-base md:text-lg leading-relaxed text-[#aaaaaa]",
+      "small": "text-sm uppercase tracking-widest text-[#aaaaaa]"
+    }
+  },
+  "layout_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-24 md:py-32",
+    "bento_gap": "gap-4 md:gap-8",
+    "border_radius": "rounded-none md:rounded-sm"
+  },
+  "components": {
+    "loading_screen": {
+      "description": "Full viewport dark overlay. 'AF' logo animates in. Curtain wipe reveal sliding UP to reveal the hero section. Built with Framer Motion.",
+      "testid": "loading-screen"
+    },
+    "navbar": {
+      "style": "Sticky top, z-50. Starts transparent over hero, transitions to solid #0a0a0a/95 backdrop-blur-xl on scroll.",
+      "features": ["Hamburger icon morphs to 'X' on toggle", "Brand logo on left, links center, CTA on right"],
+      "testid": "main-navbar"
+    },
+    "hero": {
+      "style": "Cinematic 100vh layout. Center or left aligned.",
+      "animations": "Kinetic typography: Letter-by-letter slam-in for 'COMMIT TO BE FIT'. Framer Motion staggering.",
+      "visuals": "Dark overlay (bg-black/60) over background image. Subtle smoke/particle effect. Pulsing primary CTA button.",
+      "testid": "hero-section"
+    },
+    "stats_bar": {
+      "style": "4 columns spanning width of container. Numbers count up from 0 to value when in view.",
+      "items": [
+        {"label": "Years", "value": 4, "suffix": "+", "testid": "stat-years"},
+        {"label": "Members", "value": 500, "suffix": "+", "testid": "stat-members"},
+        {"label": "Trainers", "value": 10, "suffix": "+", "testid": "stat-trainers"},
+        {"label": "Programs", "value": 6, "suffix": "+", "testid": "stat-programs"}
+      ],
+      "testid": "stats-bar"
+    },
+    "about_split": {
+      "style": "50/50 flex or grid split layout. Image with harsh shadow on one side, text on the other. Animated vertical red divider separating sections.",
+      "testid": "about-section"
+    },
+    "services_cards": {
+      "style": "Bento Grid or 3-column grid. Cards feature a 3D flip effect on hover revealing details.",
+      "items": ["Strength", "Cardio", "Aerobics", "Cross Training", "Dance & Bhangra", "Spa & Massage"],
+      "testid": "services-grid"
+    },
+    "why_choose_us": {
+      "style": "Dark parallax background. 4 Glassmorphism stat/icon panels floating above.",
+      "testid": "why-choose-us"
+    },
+    "class_schedule": {
+      "style": "Tabbed table layout. Toggle switch for Morning vs Evening.",
+      "testid": "schedule-section"
+    },
+    "pricing": {
+      "style": "3 column pricing cards. Middle card highlighted (scale slightly larger, Primary border glow). Toggle for Monthly/Quarterly/Annual.",
+      "plans": [
+        {"name": "Basic", "price": "999", "testid": "pricing-basic"},
+        {"name": "Pro", "price": "1799", "badge": "Most Popular", "highlight": true, "testid": "pricing-pro"},
+        {"name": "Elite", "price": "2999", "testid": "pricing-elite"}
+      ],
+      "testid": "pricing-section"
+    },
+    "trainers": {
+      "style": "4-column grid of trainer portraits. Flip or slide-up overlay on hover to reveal social icons.",
+      "testid": "trainers-section"
+    },
+    "testimonials": {
+      "style": "Auto-sliding carousel (Swiper or pure Framer Motion). High contrast quotation marks.",
+      "testid": "testimonials-carousel"
+    },
+    "gallery_masonry": {
+      "style": "CSS Columns or Masonry grid. Hover applies a red tint overlay (bg-[#e63946]/40) and slight image scale-up.",
+      "testid": "gallery-masonry"
+    },
+    "contact": {
+      "style": "Split view: Google Map iframe on left + Contact Form on right (form submission triggers redirect to WhatsApp).",
+      "testid": "contact-section"
+    },
+    "floating_action_buttons": {
+      "whatsapp": {"style": "Bottom-right corner, #25D366 background, continuous pulse animation.", "testid": "fab-whatsapp"},
+      "scroll_top": {"style": "Bottom-right corner (above WhatsApp), fades in after 300px scroll.", "testid": "fab-scroll-top"}
+    }
+  },
+  "animation_guidelines": {
+    "library": "framer-motion",
+    "easing_kinetic": "[0.25, 1, 0.5, 1]",
+    "scroll_reveal": "Initial: opacity 0, y 40. WhileInView: opacity 1, y 0, viewport { once: true, margin: '-100px' }",
+    "hover_flip": "Requires wrapper with perspective: 1000px, inner div with transform-style: preserve-3d, backface-visibility: hidden."
+  },
+  "media": {
+    "images": {
+      "hero": {
+        "url": "https://images.pexels.com/photos/33360904/pexels-photo-33360904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1080&w=1920",
+        "description": "Determined man working out in a gym in Cape Town, cinematic lighting."
+      },
+      "about": {
+        "url": "https://images.pexels.com/photos/33360899/pexels-photo-33360899.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=800&w=600",
+        "description": "Strong man with muscular physique posing confidently."
+      },
+      "gallery": [
+        "https://images.pexels.com/photos/4164772/pexels-photo-4164772.jpeg",
+        "https://images.pexels.com/photos/4162477/pexels-photo-4162477.jpeg",
+        "https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/841130/pexels-photo-841130.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650"
+      ],
+      "trainers": [
+        "https://images.pexels.com/photos/3912944/pexels-photo-3912944.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/10960029/pexels-photo-10960029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/4164844/pexels-photo-4164844.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650",
+        "https://images.pexels.com/photos/4164761/pexels-photo-4164761.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=650"
+      ]
+    }
+  },
+  "instructions_to_main_agent": [
+    "Apply Archetype 2: Tactical Minimalism. Use deep obsidian #0a0a0a for backgrounds. Do not use pure white backgrounds anywhere.",
+    "Implement the kinetic typography for the hero using framer-motion stagger logic. Ensure letters 'slam in'.",
+    "Hero background must have a dark overlay (e.g. bg-black/60) so text is highly accessible.",
+    "For cards, use light borders (e.g. border-white/10) instead of heavy box-shadows to separate from the dark background.",
+    "Ensure 'data-testid' is attached to all interactive components as outlined in the schema.",
+    "Do NOT use placeholder images. Use only the provided real media URLs.",
+    "Install and use 'framer-motion' for all scroll reveals, the curtain wipe loading screen, and interactive hovers.",
+    "Contact form submit should encode the form data and open the WhatsApp wa.me link directly."
+  ]
+}
